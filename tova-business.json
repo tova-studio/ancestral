@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-02T21:45:15.674Z",
+  "slug": "ldf",
+  "name": "Ancestral",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Cafes",
+    "niche": "cafes",
+    "group": "Food & hospitality"
+  },
+  "contact": {
+    "phone": "+6432600111",
+    "email": "canty@ldf.co.nz",
+    "address": "Ground Floor Ernest Rutherford Building, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/2448385458511419"
+  },
+  "about": {
+    "overview": "Established in 2000, LaoDiFang is a Chinese Cafe, restaurant with private Karaoke rooms. We specialise in Babble teas and authentic Chinese food (Sichuan and Malaysian). Plus has eight rooms ranging in size and function, Each private KTV room is individually decorated, and features purpose-built group seating and a state-of-the-art audio-visual system, to ensure that every performance will have you sounding like a pro.",
+    "tagline": "Foods and Beverage",
+    "services": [
+      "OPENING TIMES"
+    ]
+  },
+  "before": {
+    "url": "http://www.ldf.co.nz/",
+    "domain": "ldf.co.nz",
+    "finalUrl": "https://ldf.co.nz/",
+    "title": "Ancestral (Lao Di Fang) – Ancestral (Lao Di Fang)",
+    "pages": 9,
+    "score": 52,
+    "assessedAt": "2026-12-02T09:35:00.250Z",
+    "issues": [
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "stale-copyright",
+        "title": "Looks out of date",
+        "evidence": "Footer copyright reads 2017, 9 years ago."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "img-alt",
+        "title": "Images missing descriptions",
+        "evidence": "5 of 7 images have no alt text (accessibility and SEO)."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/ancestral/",
+    "repoUrl": "https://github.com/tova-studio/ancestral",
+    "generator": "claude",
+    "accent": "#c79c60",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-02T21:45:15.674Z"
+  }
+}
